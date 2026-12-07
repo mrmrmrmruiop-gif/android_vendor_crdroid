@@ -324,3 +324,10 @@ PRODUCT_PRODUCT_PROPERTIES += \
     debug.sf.latch_unsignaled=1 \
     persist.sys.scrollingcache=3 \
     windowsmgr.max_events_per_sec=150
+# ==========================================
+# PureFrame Liquid Glass (Window Blur Engine)
+# ==========================================
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.surface_flinger.supports_background_blur=1 \
+    ro.sf.blurs_are_expensive=0 \
+    persist.sys.pureframe.liquid_glass=1
