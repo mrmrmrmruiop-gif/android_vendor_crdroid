@@ -131,8 +131,8 @@ endif
 TARGET_SCREEN_WIDTH ?= 1080
 TARGET_SCREEN_HEIGHT ?= 1920
 PRODUCT_PACKAGES += \
-    bootanimation.zip \
-    bootanimation-dark.zip
+    #bootanimation.zip \
+    #bootanimation-dark.zip
 
 # Lineage interfaces
 PRODUCT_PACKAGES += \
@@ -331,3 +331,8 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.surface_flinger.supports_background_blur=1 \
     ro.sf.blurs_are_expensive=0 \
     persist.sys.pureframe.liquid_glass=1
+# ==========================================
+# PureFrame Custom Boot Animation
+# ==========================================
+PRODUCT_COPY_FILES += \
+    vendor/lineage/prebuilt/common/bootanimation/bootanimation.zip:$(TARGET_COPY_OUT_PRODUCT)/media/bootanimation.zip
