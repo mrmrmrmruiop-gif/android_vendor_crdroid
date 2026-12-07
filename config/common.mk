@@ -307,3 +307,20 @@ include vendor/lineage/config/version.mk
 
 -include $(WORKSPACE)/build_env/image-auto-bits.mk
 -include vendor/lineage/config/partner_gms.mk
+# ==========================================
+# PureFrame 4GB RAM & Smoothness Optimizations
+# ==========================================
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.pureframe.edition=PureFrame-4GB \
+    persist.sys.zram_enabled=1 \
+    ro.lmk.use_psi=true \
+    ro.lmk.low=1001 \
+    ro.lmk.medium=800 \
+    ro.lmk.critical=0 \
+    ro.lmk.critical_upgrade=true \
+    ro.lmk.upgrade_pressure=40 \
+    ro.lmk.downgrade_pressure=60 \
+    ro.sys.fw.bg_apps_limit=24 \
+    debug.sf.latch_unsignaled=1 \
+    persist.sys.scrollingcache=3 \
+    windowsmgr.max_events_per_sec=150
